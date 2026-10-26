@@ -1,0 +1,4 @@
+interface:
+  display_name: "sunyuchen-writing"
+  short_description: "把真实事件材料润色为克制、电影感、物件驱动的中文叙事"
+  default_prompt: "Use $sunyuchen-writing to rewrite my event notes into restrained cinematic Chinese prose without inventing facts."

@@ -31,6 +31,7 @@ cp -r <skill-name> C:/Users/<你>/\.claude/skills/
 
 | Skill | 用途 |
 |---|---|
+| [sunyuchen-writing](sunyuchen-writing/) | 将中文叙事材料改写为克制、电影感、细节驱动的第一人称文字。 |
 | [humanizer-zh](humanizer-zh/) | 去除中文文本中的 AI 写作痕迹，调整空泛表达、机械句式与模板化结构，让表达更自然。 |
 | `blog-cover-prompt` | 根据文章内容生成与 Firefly 博客现有封面风格一致的深蓝电光技术封面绘图提示词。 |
 | `material-suitability-audit` | 多角度评估学习材料、教材或学习路线是否适合理解型学习者，并给出教学重构方案。 |

@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Skills：自用 AI Agent 技能库，按写作与表达、工程与规划、学习与教学分类的 17 个技能">
+  <img src="assets/hero.svg" width="100%" alt="Skills：自用 AI Agent 技能库，按写作与表达、工程与规划、学习与教学分类的 18 个技能">
 </p>
 
 <p align="center">
-  <strong>17 个自用 AI Agent 技能，覆盖写作、工程规划和学习教学。</strong><br>
+  <strong>18 个自用 AI Agent 技能，覆盖写作、工程规划和学习教学。</strong><br>
   每个技能是一个带 <code>SKILL.md</code> 的目录，复制到 Claude Code 或 Codex 的技能目录即可调用。
 </p>
 
 <p align="center">
   <a href="https://github.com/HP-Patience/Skills/stargazers"><img src="https://img.shields.io/github/stars/HP-Patience/Skills?style=flat-square&color=f2c14e" alt="GitHub stars"></a>
   <a href="https://github.com/HP-Patience/Skills/commits/main"><img src="https://img.shields.io/github/last-commit/HP-Patience/Skills?style=flat-square&color=3ec6b0" alt="最近提交"></a>
-  <a href="#全部技能"><img src="https://img.shields.io/badge/skills-17-ff7a59?style=flat-square" alt="技能数量：17"></a>
+  <a href="#全部技能"><img src="https://img.shields.io/badge/skills-18-ff7a59?style=flat-square" alt="技能数量：18"></a>
   <a href="#安装"><img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex-8b93a1?style=flat-square" alt="适用于 Claude Code 和 Codex"></a>
   <a href="#许可"><img src="https://img.shields.io/badge/license-MIT-0e1116?style=flat-square" alt="许可：MIT"></a>
 </p>
@@ -32,6 +32,7 @@
 
 ### 写作与表达
 
+- **[sunyuchen-writing](skills/sunyuchen-writing/)** — 将中文叙事材料改写为克制、电影感、细节驱动的第一人称文字。
 - **[humanizer-zh](skills/humanizer-zh/)** — 去除中文文本的 AI 写作痕迹，调整空泛表达、机械句式与模板化结构。
 - **[blog-cover-prompt](skills/blog-cover-prompt/)** — 根据文章标题、摘要或正文，生成深蓝黑底、电蓝全息风格的博客封面提示词。
 - **[beautify-github-readme](skills/beautify-github-readme/)** — 重构 README 的内容层级与视觉系统，或独立创建 SVG、PNG/WebP、GIF 素材。
