@@ -35,8 +35,9 @@
 ### Codex
 
 ```bash
-git clone https://github.com/HP-Patience/sunyuchen-writing.git \
-  ~/.agents/skills/sunyuchen-writing
+git clone https://github.com/HP-Patience/Skills.git
+mkdir -p ~/.agents/skills
+cp -R Skills/skills/sunyuchen-writing ~/.agents/skills/
 ```
 
 然后重新启动 Codex。
@@ -54,8 +55,9 @@ $sunyuchen-writing
 ### Claude Code
 
 ```bash
-git clone https://github.com/HP-Patience/sunyuchen-writing.git \
-  ~/.claude/skills/sunyuchen-writing
+git clone https://github.com/HP-Patience/Skills.git
+mkdir -p ~/.claude/skills
+cp -R Skills/skills/sunyuchen-writing ~/.claude/skills/
 ```
 
 然后重新启动 Claude Code。
@@ -163,18 +165,18 @@ sunyuchen-writing/
 
 ## 更新
 
-如果已经安装：
+在本机的 Skills 仓库目录更新源码，再把技能文件覆盖到安装目录。下例假定仓库位于当前目录下的 `Skills`；若已克隆到其他位置，替换为实际路径。
 
 ```bash
-cd ~/.agents/skills/sunyuchen-writing
-git pull
+git -C Skills pull --ff-only
+cp -R Skills/skills/sunyuchen-writing/. ~/.agents/skills/sunyuchen-writing/
 ```
 
 Claude Code：
 
 ```bash
-cd ~/.claude/skills/sunyuchen-writing
-git pull
+git -C Skills pull --ff-only
+cp -R Skills/skills/sunyuchen-writing/. ~/.claude/skills/sunyuchen-writing/
 ```
 
 ---
