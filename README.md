@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Skills：自用 AI Agent 技能库，按写作与表达、工程与规划、学习与教学分类的 18 个技能">
+  <img src="assets/hero.svg" width="100%" alt="Skills：自用 AI Agent 技能库，按写作与表达、工程与规划、学习与教学分类的 19 个技能">
 </p>
 
 <p align="center">
-  <strong>18 个自用 AI Agent 技能，覆盖写作、工程规划和学习教学。</strong><br>
+  <strong>19 个自用 AI Agent 技能，覆盖写作、工程规划和学习教学。</strong><br>
   每个技能是一个带 <code>SKILL.md</code> 的目录，复制到 Claude Code 或 Codex 的技能目录即可调用。
 </p>
 
 <p align="center">
   <a href="https://github.com/HP-Patience/Skills/stargazers"><img src="https://img.shields.io/github/stars/HP-Patience/Skills?style=flat-square&color=f2c14e" alt="GitHub stars"></a>
   <a href="https://github.com/HP-Patience/Skills/commits/main"><img src="https://img.shields.io/github/last-commit/HP-Patience/Skills?style=flat-square&color=3ec6b0" alt="最近提交"></a>
-  <a href="#全部技能"><img src="https://img.shields.io/badge/skills-18-ff7a59?style=flat-square" alt="技能数量：18"></a>
+  <a href="#全部技能"><img src="https://img.shields.io/badge/skills-19-ff7a59?style=flat-square" alt="技能数量：19"></a>
   <a href="#安装"><img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex-8b93a1?style=flat-square" alt="适用于 Claude Code 和 Codex"></a>
   <a href="#许可"><img src="https://img.shields.io/badge/license-MIT-0e1116?style=flat-square" alt="许可：MIT"></a>
 </p>
@@ -32,6 +32,7 @@
 
 ### 写作与表达
 
+- **[writing-dna-skill](skills/writing-dna-skill/)** — 从至少 20 篇完整文章中蒸馏可复用的写作 DNA（语言、结构、选题、素材、认知框架与视觉风格），产出 `Writing-DNA.md` 并据此写作。
 - **[sunyuchen-writing](skills/sunyuchen-writing/)** — 将中文叙事材料改写为克制、电影感、细节驱动的第一人称文字。
 - **[humanizer-zh](skills/humanizer-zh/)** — 去除中文文本的 AI 写作痕迹，调整空泛表达、机械句式与模板化结构。
 - **[blog-cover-prompt](skills/blog-cover-prompt/)** — 根据文章标题、摘要或正文，生成深蓝黑底、电蓝全息风格的博客封面提示词。
@@ -94,6 +95,7 @@ cp -r skills/humanizer-zh ~/.codex/skills/
 
 ## 第三方技能来源
 
+- **writing-dna-skill**：收录自 [larashero3-dotcom/writing-dna-skill](https://github.com/larashero3-dotcom/writing-dna-skill)（MIT），原仓库已迁入本技能库，上游副本不再单独维护。
 - **humanizer-zh**：收录自 [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)，保留本地版本（上游提交 `91f3d394db8419c20d67ebe22a96cf8fee0a404b`），未升级到上游新版。核心内容翻译自 [blader/humanizer](https://github.com/blader/humanizer)，实用规则参考 [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop)，基础指南为维基百科的 [AI 写作特征](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)。原项目的 MIT 许可证与版权声明保留在 [skills/humanizer-zh/LICENSE](skills/humanizer-zh/LICENSE)。
 
 ## 许可
