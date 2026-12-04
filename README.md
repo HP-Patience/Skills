@@ -17,7 +17,7 @@
 
 ## 常用技能
 
-我日常最常用的六个：
+我日常最常用的五个：
 
 | 技能 | 什么时候用 |
 |------|-----------|
@@ -26,7 +26,6 @@
 | [beautify-github-readme](skills/beautify-github-readme/) | 重新设计 GitHub README，或单独做头图、徽章等视觉素材 |
 | [requirement-validate](skills/requirement-validate/) | 动手前先复述需求，确认理解一致再开工 |
 | [vibe-learn](skills/vibe-learn/) | 非科班学开发：学工具怎么用、怎么向 AI 描述需求 |
-| [bili-subtitle-download](skills/bili-subtitle-download/) | 下载 B 站视频字幕，输出 JSON、SRT 和 Markdown |
 
 ## 全部技能
 
