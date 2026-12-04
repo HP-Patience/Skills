@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端参数调节器"
+  short_description: "根据截图或元素定位生成临时滑块与选择器并回填参数"
+  default_prompt: "使用 $visual-param-tuner 分析我提供的截图或元素定位，先给出可调参数选项，再把选中的参数做成临时前端控件；复制我的参数后应用到源码并删除临时控件。"

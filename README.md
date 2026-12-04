@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Skills：自用 AI Agent 技能库，按写作与表达、工程与规划、学习与教学分类的 19 个技能">
+  <img src="assets/hero.svg" width="100%" alt="Skills：自用 AI Agent 技能库，按写作与表达、工程与规划、学习与教学分类的 20 个技能">
 </p>
 
 <p align="center">
-  <strong>19 个自用 AI Agent 技能，覆盖写作、工程规划和学习教学。</strong><br>
+  <strong>20 个自用 AI Agent 技能，覆盖写作、工程规划和学习教学。</strong><br>
   每个技能是一个带 <code>SKILL.md</code> 的目录，复制到 Claude Code 或 Codex 的技能目录即可调用。
 </p>
 
 <p align="center">
   <a href="https://github.com/HP-Patience/Skills/stargazers"><img src="https://img.shields.io/github/stars/HP-Patience/Skills?style=flat-square&color=f2c14e" alt="GitHub stars"></a>
   <a href="https://github.com/HP-Patience/Skills/commits/main"><img src="https://img.shields.io/github/last-commit/HP-Patience/Skills?style=flat-square&color=3ec6b0" alt="最近提交"></a>
-  <a href="#全部技能"><img src="https://img.shields.io/badge/skills-19-ff7a59?style=flat-square" alt="技能数量：19"></a>
+  <a href="#全部技能"><img src="https://img.shields.io/badge/skills-20-ff7a59?style=flat-square" alt="技能数量：20"></a>
   <a href="#安装"><img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex-8b93a1?style=flat-square" alt="适用于 Claude Code 和 Codex"></a>
   <a href="#许可"><img src="https://img.shields.io/badge/license-MIT-0e1116?style=flat-square" alt="许可：MIT"></a>
 </p>
@@ -42,6 +42,7 @@
 ### 工程与规划
 
 - **[requirement-validate](skills/requirement-validate/)** — 需求理解确认闭环：复述需求，用户确认后结束，不直接进入实现。
+- **[visual-param-tuner](skills/visual-param-tuner/)** — 根据截图、路由、组件或元素定位生成临时参数控件，复制参数后写回源码并清理临时 UI。
 - **[skill-optimizer](skills/skill-optimizer/)** — 用 7 层诊断框架分析并优化 Agent Skill 定义。
 - **[systematic-planning](skills/systematic-planning/)** — 把学习、考试、项目或能力建设目标拆成可执行、可复盘的计划。
 - **[image-understanding](skills/image-understanding/)** — 用本地 Qwen2-VL-2B-Instruct 分析图片，支持中文描述和图片问答。
